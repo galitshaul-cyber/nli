@@ -525,129 +525,7 @@
     }
 
     /* =========================================================
-       SECTION 2: PRIVACY VALUES DICTIONARY (מילון ערכים)
-       ========================================================= */
-    .dict-search-toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--space-sm);
-      margin-bottom: var(--space-md);
-      align-items: center;
-      background: var(--surface-container-low);
-      padding: var(--space-sm) var(--space-md);
-      border: 1px solid var(--border-subtle);
-    }
-
-    .search-input-wrap {
-      flex: 1;
-      min-width: 240px;
-      position: relative;
-    }
-
-    .search-input-wrap input {
-      width: 100%;
-      padding: 8px 34px 8px 12px;
-      border: 2px solid var(--outline);
-      background: #ffffff;
-      font-size: 0.9rem;
-    }
-
-    .search-icon {
-      position: absolute;
-      right: 10px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--on-surface-variant);
-      pointer-events: none;
-    }
-
-    .dict-tabs {
-      display: flex;
-      gap: 4px;
-      flex-wrap: wrap;
-    }
-
-    .dict-tab-pill {
-      padding: 6px 14px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      background: var(--background);
-      border: 1px solid var(--outline-variant);
-      cursor: pointer;
-      border-radius: 20px;
-    }
-    .dict-tab-pill.active {
-      background: var(--primary);
-      color: #ffffff;
-      border-color: var(--primary);
-    }
-
-    .dict-cards-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-      gap: var(--space-md);
-    }
-
-    .dict-card {
-      border: 2px solid var(--border-subtle);
-      background: #ffffff;
-      padding: var(--space-md);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: border-color var(--dur-micro);
-    }
-
-    .dict-card:hover { border-color: var(--tertiary); }
-    .dict-card-top { margin-bottom: var(--space-sm); }
-
-    .dict-card-badge {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 2px 8px;
-      margin-bottom: 6px;
-      border-radius: 2px;
-    }
-    .badge-no-limit { background: var(--positive-container); color: var(--on-positive-container); }
-    .badge-with-limit { background: var(--error-container); color: var(--on-error-container); }
-    .badge-confidential { background: #e0e7ff; color: #3730a3; }
-
-    .dict-card-title {
-      font-size: 1.05rem;
-      font-weight: 800;
-      margin: 0 0 6px;
-      color: var(--on-surface);
-    }
-
-    .dict-card-desc {
-      font-size: 0.86rem;
-      color: var(--on-surface-variant);
-      line-height: 1.5;
-      margin-bottom: var(--space-sm);
-    }
-
-    .dict-card-examples {
-      background: var(--surface-container-low);
-      padding: 8px 10px;
-      font-size: 0.8rem;
-      border-right: 3px solid var(--primary);
-      margin-bottom: var(--space-sm);
-    }
-
-    .dict-card-footer {
-      border-top: 1px solid var(--border-subtle);
-      padding-top: 8px;
-      font-size: 0.78rem;
-      font-family: var(--font-mono);
-      color: var(--primary);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    /* =========================================================
-       SECTION 3: MARC 21 GUIDE TAB (מדריך שדות MARC 21)
+       SECTION 2: MARC 21 GUIDE TAB (מדריך שדות MARC 21)
        ========================================================= */
     .section-card {
       background: var(--background);
@@ -793,6 +671,128 @@
       font-size: 0.8125rem;
     }
 
+    /* =========================================================
+       SECTION 3: PRIVACY VALUES DICTIONARY (מילון ערכים)
+       ========================================================= */
+    .dict-search-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+      align-items: center;
+      background: var(--surface-container-low);
+      padding: var(--space-sm) var(--space-md);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .search-input-wrap {
+      flex: 1;
+      min-width: 240px;
+      position: relative;
+    }
+
+    .search-input-wrap input {
+      width: 100%;
+      padding: 8px 34px 8px 12px;
+      border: 2px solid var(--outline);
+      background: #ffffff;
+      font-size: 0.9rem;
+    }
+
+    .search-icon {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--on-surface-variant);
+      pointer-events: none;
+    }
+
+    .dict-tabs {
+      display: flex;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .dict-tab-pill {
+      padding: 6px 14px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      cursor: pointer;
+      border-radius: 20px;
+    }
+    .dict-tab-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .dict-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: var(--space-md);
+    }
+
+    .dict-card {
+      border: 2px solid var(--border-subtle);
+      background: #ffffff;
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color var(--dur-micro);
+    }
+
+    .dict-card:hover { border-color: var(--tertiary); }
+    .dict-card-top { margin-bottom: var(--space-sm); }
+
+    .dict-card-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      margin-bottom: 6px;
+      border-radius: 2px;
+    }
+    .badge-no-limit { background: var(--positive-container); color: var(--on-positive-container); }
+    .badge-with-limit { background: var(--error-container); color: var(--on-error-container); }
+    .badge-confidential { background: #e0e7ff; color: #3730a3; }
+
+    .dict-card-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin: 0 0 6px;
+      color: var(--on-surface);
+    }
+
+    .dict-card-desc {
+      font-size: 0.86rem;
+      color: var(--on-surface-variant);
+      line-height: 1.5;
+      margin-bottom: var(--space-sm);
+    }
+
+    .dict-card-examples {
+      background: var(--surface-container-low);
+      padding: 8px 10px;
+      font-size: 0.8rem;
+      border-right: 3px solid var(--primary);
+      margin-bottom: var(--space-sm);
+    }
+
+    .dict-card-footer {
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 8px;
+      font-size: 0.78rem;
+      font-family: var(--font-mono);
+      color: var(--primary);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
     @media print {
       .nli-banner-badges, .nav-tabs, .btn-secondary {
         display: none !important;
@@ -863,13 +863,13 @@
         <i data-lucide="sparkles" aria-hidden="true" style="width: 18px; height: 18px;"></i>
         אשף קבלת החלטות מהיר
       </button>
-      <button class="nav-tab-btn" role="tab" aria-selected="false" id="tabBtnDict" onclick="switchMainTab('dict')">
-        <i data-lucide="book-open" aria-hidden="true" style="width: 18px; height: 18px;"></i>
-        מילון ערכי פרטיות וחיסיון
-      </button>
       <button class="nav-tab-btn" role="tab" aria-selected="false" id="tabBtnMarc" onclick="switchMainTab('marc')">
         <i data-lucide="database" aria-hidden="true" style="width: 18px; height: 18px;"></i>
         מדריך שדות MARC 21 וערכי קיטלוג
+      </button>
+      <button class="nav-tab-btn" role="tab" aria-selected="false" id="tabBtnDict" onclick="switchMainTab('dict')">
+        <i data-lucide="book-open" aria-hidden="true" style="width: 18px; height: 18px;"></i>
+        מילון ערכי פרטיות וחיסיון
       </button>
     </nav>
 
@@ -1076,36 +1076,7 @@
     </section>
 
     <!-- =========================================================================
-         TAB 2: PRIVACY & CONFIDENTIALITY DICTIONARY (מילון ערכים)
-         ========================================================================= -->
-    <section id="pane-dict" class="tab-pane" role="tabpanel" aria-labelledby="tabBtnDict">
-      <div style="margin-bottom: var(--space-md); border-right: 4px solid var(--tertiary); padding-right: var(--space-md);">
-        <h2 style="margin: 0 0 4px; font-size: var(--headline-size);">מילון ערכי הפרטיות והחיסיון בקטלוג</h2>
-        <p style="margin: 0; font-size: 0.88rem; color: var(--on-surface-variant);">
-          רשימה מבוקרת וסגורה של כל הערכים התקניים לשדה 952 ($$f פרטיות, $$i חיסיון) על פי מדיניות הספרייה הלאומית.
-        </p>
-      </div>
-
-      <!-- Search & Filter Bar -->
-      <div class="dict-search-toolbar">
-        <div class="search-input-wrap">
-          <i data-lucide="search" aria-hidden="true" class="search-icon" style="width: 18px; height: 18px;"></i>
-          <input type="text" id="dictSearchInput" placeholder="חפשו ערך, מילת מפתח או דוגמה (למשל: רפואי, עובש, קטין, 100 שנה...)" oninput="filterDictCards()">
-        </div>
-        <div class="dict-tabs">
-          <button class="dict-tab-pill active" id="pill_all" onclick="filterDictTab('all')">הכל (23)</button>
-          <button class="dict-tab-pill" id="pill_no_limit" onclick="filterDictTab('no_limit')">ללא מגבלה (טבלה 2)</button>
-          <button class="dict-tab-pill" id="pill_with_limit" onclick="filterDictTab('with_limit')">עם מגבלה (טבלה 3)</button>
-          <button class="dict-tab-pill" id="pill_confidential" onclick="filterDictTab('confidential')">ערכי חיסיון (טבלה 4)</button>
-        </div>
-      </div>
-
-      <!-- Cards Grid (Populated dynamically) -->
-      <div class="dict-cards-grid" id="dictGrid"></div>
-    </section>
-
-    <!-- =========================================================================
-         TAB 3: MARC 21 GUIDE (מדריך שדות MARC 21 וערכי קיטלוג)
+         TAB 2: MARC 21 GUIDE (מדריך שדות MARC 21 וערכי קיטלוג)
          ========================================================================= -->
     <section id="pane-marc" class="tab-pane" role="tabpanel" aria-labelledby="tabBtnMarc">
       <div class="section-card">
@@ -1340,6 +1311,35 @@
           </div>
         </div>
       </div>
+    </section>
+
+    <!-- =========================================================================
+         TAB 3: PRIVACY & CONFIDENTIALITY DICTIONARY (מילון ערכים)
+         ========================================================================= -->
+    <section id="pane-dict" class="tab-pane" role="tabpanel" aria-labelledby="tabBtnDict">
+      <div style="margin-bottom: var(--space-md); border-right: 4px solid var(--tertiary); padding-right: var(--space-md);">
+        <h2 style="margin: 0 0 4px; font-size: var(--headline-size);">מילון ערכי הפרטיות והחיסיון בקטלוג</h2>
+        <p style="margin: 0; font-size: 0.88rem; color: var(--on-surface-variant);">
+          רשימה מבוקרת וסגורה של כל הערכים התקניים לשדה 952 ($$f פרטיות, $$i חיסיון) על פי מדיניות הספרייה הלאומית.
+        </p>
+      </div>
+
+      <!-- Search & Filter Bar -->
+      <div class="dict-search-toolbar">
+        <div class="search-input-wrap">
+          <i data-lucide="search" aria-hidden="true" class="search-icon" style="width: 18px; height: 18px;"></i>
+          <input type="text" id="dictSearchInput" placeholder="חפשו ערך, מילת מפתח או דוגמה (למשל: רפואי, עובש, קטין, 100 שנה...)" oninput="filterDictCards()">
+        </div>
+        <div class="dict-tabs">
+          <button class="dict-tab-pill active" id="pill_all" onclick="filterDictTab('all')">הכל (23)</button>
+          <button class="dict-tab-pill" id="pill_no_limit" onclick="filterDictTab('no_limit')">ללא מגבלה (טבלה 2)</button>
+          <button class="dict-tab-pill" id="pill_with_limit" onclick="filterDictTab('with_limit')">עם מגבלה (טבלה 3)</button>
+          <button class="dict-tab-pill" id="pill_confidential" onclick="filterDictTab('confidential')">ערכי חיסיון (טבלה 4)</button>
+        </div>
+      </div>
+
+      <!-- Cards Grid (Populated dynamically) -->
+      <div class="dict-cards-grid" id="dictGrid"></div>
     </section>
 
   </main>
@@ -1627,8 +1627,8 @@
 
       const tabMap = {
         wizard: { btn: 'tabBtnWizard', pane: 'pane-wizard' },
-        dict:   { btn: 'tabBtnDict',   pane: 'pane-dict' },
-        marc:   { btn: 'tabBtnMarc',   pane: 'pane-marc' }
+        marc:   { btn: 'tabBtnMarc',   pane: 'pane-marc' },
+        dict:   { btn: 'tabBtnDict',   pane: 'pane-dict' }
       };
 
       const target = tabMap[tabKey];
@@ -1783,86 +1783,7 @@
     }
 
     // =========================================================================
-    // 5. DICTIONARY RENDERING & FILTERING
-    // =========================================================================
-
-    function renderDictionaryCards() {
-      const grid = document.getElementById('dictGrid');
-      if (!grid) return;
-      grid.innerHTML = '';
-
-      const query = (appState.dictSearch || '').trim().toLowerCase();
-      const cat = appState.dictFilter || 'all';
-
-      const filtered = PRIVACY_DICTIONARY.filter(item => {
-        if (cat !== 'all' && item.category !== cat) return false;
-        if (!query) return true;
-        return (
-          item.name.toLowerCase().includes(query) ||
-          item.desc.toLowerCase().includes(query) ||
-          item.marc.toLowerCase().includes(query) ||
-          (item.examples || '').toLowerCase().includes(query)
-        );
-      });
-
-      if (filtered.length === 0) {
-        grid.innerHTML = `
-          <div style="grid-column: 1 / -1; padding: 30px; text-align: center; color: var(--on-surface-variant); background: var(--surface-container-low);">
-            לא נמצאו ערכים התואמים את החיפוש "${query}".
-          </div>
-        `;
-        return;
-      }
-
-      filtered.forEach(item => {
-        const card = document.createElement('div');
-        card.className = 'dict-card';
-
-        let badgeClass = 'badge-with-limit';
-        let badgeLabel = 'טבלה 3: עם מגבלת פרטיות';
-        if (item.category === 'no_limit') {
-          badgeClass = 'badge-no-limit';
-          badgeLabel = 'טבלה 2: אין מגבלת פרטיות';
-        } else if (item.category === 'confidential') {
-          badgeClass = 'badge-confidential';
-          badgeLabel = 'טבלה 4: ערכי חיסיון';
-        }
-
-        card.innerHTML = `
-          <div class="dict-card-top">
-            <span class="dict-card-badge ${badgeClass}">${badgeLabel}</span>
-            <h4 class="dict-card-title">${item.name}</h4>
-            <div class="dict-card-desc">${item.desc}</div>
-            <div style="font-size: 0.8rem; margin-bottom: 6px;"><strong>קריטריון הכרעה:</strong> ${item.criteria}</div>
-            <div class="dict-card-examples"><strong>דוגמה:</strong> ${item.examples}</div>
-          </div>
-          <div class="dict-card-footer">
-            <span style="font-size: 0.72rem; color: var(--on-surface-variant);">MARC 21:</span>
-            <code class="mono-code" style="color: var(--primary); font-weight: 700;">${item.marc}</code>
-          </div>
-        `;
-        grid.appendChild(card);
-      });
-    }
-
-    function filterDictTab(cat) {
-      appState.dictFilter = cat;
-      document.querySelectorAll('.dict-tab-pill').forEach(p => p.classList.remove('active'));
-      const pill = document.getElementById('pill_' + cat);
-      if (pill) pill.classList.add('active');
-      renderDictionaryCards();
-    }
-
-    function filterDictCards() {
-      const input = document.getElementById('dictSearchInput');
-      if (input) {
-        appState.dictSearch = input.value;
-        renderDictionaryCards();
-      }
-    }
-
-    // =========================================================================
-    // 6. MARC 21 GUIDE TAB
+    // 5. MARC 21 GUIDE TAB
     // =========================================================================
 
     function filter952Table(query) {
@@ -1957,6 +1878,85 @@
       }).catch(() => {
         alert('העתקה ידנית: ' + text);
       });
+    }
+
+    // =========================================================================
+    // 6. DICTIONARY RENDERING & FILTERING
+    // =========================================================================
+
+    function renderDictionaryCards() {
+      const grid = document.getElementById('dictGrid');
+      if (!grid) return;
+      grid.innerHTML = '';
+
+      const query = (appState.dictSearch || '').trim().toLowerCase();
+      const cat = appState.dictFilter || 'all';
+
+      const filtered = PRIVACY_DICTIONARY.filter(item => {
+        if (cat !== 'all' && item.category !== cat) return false;
+        if (!query) return true;
+        return (
+          item.name.toLowerCase().includes(query) ||
+          item.desc.toLowerCase().includes(query) ||
+          item.marc.toLowerCase().includes(query) ||
+          (item.examples || '').toLowerCase().includes(query)
+        );
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div style="grid-column: 1 / -1; padding: 30px; text-align: center; color: var(--on-surface-variant); background: var(--surface-container-low);">
+            לא נמצאו ערכים התואמים את החיפוש "${query}".
+          </div>
+        `;
+        return;
+      }
+
+      filtered.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'dict-card';
+
+        let badgeClass = 'badge-with-limit';
+        let badgeLabel = 'טבלה 3: עם מגבלת פרטיות';
+        if (item.category === 'no_limit') {
+          badgeClass = 'badge-no-limit';
+          badgeLabel = 'טבלה 2: אין מגבלת פרטיות';
+        } else if (item.category === 'confidential') {
+          badgeClass = 'badge-confidential';
+          badgeLabel = 'טבלה 4: ערכי חיסיון';
+        }
+
+        card.innerHTML = `
+          <div class="dict-card-top">
+            <span class="dict-card-badge ${badgeClass}">${badgeLabel}</span>
+            <h4 class="dict-card-title">${item.name}</h4>
+            <div class="dict-card-desc">${item.desc}</div>
+            <div style="font-size: 0.8rem; margin-bottom: 6px;"><strong>קריטריון הכרעה:</strong> ${item.criteria}</div>
+            <div class="dict-card-examples"><strong>דוגמה:</strong> ${item.examples}</div>
+          </div>
+          <div class="dict-card-footer">
+            <span style="font-size: 0.72rem; color: var(--on-surface-variant);">MARC 21:</span>
+            <code class="mono-code" style="color: var(--primary); font-weight: 700;">${item.marc}</code>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function filterDictTab(cat) {
+      appState.dictFilter = cat;
+      document.querySelectorAll('.dict-tab-pill').forEach(p => p.classList.remove('active'));
+      const pill = document.getElementById('pill_' + cat);
+      if (pill) pill.classList.add('active');
+      renderDictionaryCards();
+    }
+
+    function filterDictCards() {
+      const input = document.getElementById('dictSearchInput');
+      if (input) {
+        appState.dictSearch = input.value;
+        renderDictionaryCards();
+      }
     }
 
     document.addEventListener('DOMContentLoaded', initApp);
