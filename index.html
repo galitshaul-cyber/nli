@@ -58,10 +58,6 @@
       --error-container: #faeae8;
       --on-error-container: #8a1d0d;
 
-      --purple: #582c82;
-      --purple-container: #ede7f6;
-      --on-purple-container: #32194a;
-
       /* Typography Scale */
       --font-headline: 'Heebo', sans-serif;
       --font-body: 'Heebo', sans-serif;
@@ -306,15 +302,6 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Shared Badge Tag */
-    .node-tag {
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 2px;
-    }
-    .node-tag.tag-check { background: #e0f2fe; color: #0369a1; }
-
     /* =========================================================
        SECTION 1: INTERACTIVE DECISION WIZARD (אשף המקטלג)
        ========================================================= */
@@ -414,6 +401,21 @@
       height: 17px;
       flex-shrink: 0;
     }
+
+    .btn-secondary {
+      background: var(--surface-container);
+      color: var(--on-surface);
+      border: 2px solid var(--outline-variant);
+      padding: 8px 18px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    .btn-secondary:hover { background: var(--surface-container-high); }
 
     .wizard-result-box {
       border: 3px solid var(--primary);
@@ -645,166 +647,7 @@
     }
 
     /* =========================================================
-       SECTION 3: CASE STUDY SIMULATOR (מעבדת תרגול מקרים)
-       ========================================================= */
-    .simulator-container {
-      display: grid;
-      grid-template-columns: 320px 1fr;
-      gap: var(--space-lg);
-    }
-
-    @media (max-width: 860px) {
-      .simulator-container { grid-template-columns: 1fr; }
-    }
-
-    .case-nav-list {
-      border: 2px solid var(--outline);
-      background: var(--surface-container-low);
-      padding: var(--space-sm);
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .case-nav-item {
-      padding: 10px 12px;
-      background: #ffffff;
-      border: 1px solid var(--border-subtle);
-      cursor: pointer;
-      text-align: right;
-      transition: all var(--dur-micro);
-    }
-
-    .case-nav-item:hover {
-      border-color: var(--primary);
-      background: var(--primary-container);
-    }
-
-    .case-nav-item.active {
-      border-color: var(--primary);
-      background: var(--primary);
-      color: #ffffff;
-      font-weight: 700;
-    }
-    .case-nav-item.active .case-nav-sub { color: #cbd5e1; }
-
-    .case-nav-num {
-      font-size: 0.72rem;
-      font-weight: 700;
-      opacity: 0.8;
-      display: block;
-    }
-    .case-nav-title {
-      font-size: 0.88rem;
-      font-weight: 700;
-      margin: 2px 0;
-    }
-    .case-nav-sub {
-      font-size: 0.76rem;
-      color: var(--on-surface-variant);
-    }
-
-    .case-workspace {
-      border: 2px solid var(--outline);
-      background: #ffffff;
-      padding: var(--space-lg);
-    }
-
-    .case-scenario-card {
-      background: var(--surface-container-low);
-      border-right: 4px solid var(--tertiary);
-      padding: var(--space-md);
-      margin-bottom: var(--space-md);
-    }
-
-    .case-scenario-card h3 {
-      margin: 0 0 8px;
-      font-size: 1.15rem;
-      color: var(--primary);
-    }
-
-    .case-options-group {
-      margin: var(--space-md) 0;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .case-option-label {
-      padding: 12px;
-      border: 2px solid var(--border-subtle);
-      background: #ffffff;
-      cursor: pointer;
-      display: flex;
-      gap: 10px;
-      align-items: flex-start;
-      font-size: 0.9rem;
-      transition: border-color var(--dur-micro);
-    }
-
-    .case-option-label:hover { border-color: var(--primary); }
-    .case-option-label.selected {
-      border-color: var(--primary);
-      background-color: var(--primary-container);
-    }
-
-    .case-feedback-box {
-      margin-top: var(--space-md);
-      padding: var(--space-md);
-      border-radius: 2px;
-      display: none;
-      animation: fadeIn var(--dur-micro) ease;
-    }
-
-    .case-feedback-box.visible { display: block; }
-    .case-feedback-box.correct {
-      background: var(--positive-container);
-      border: 2px solid var(--positive);
-      color: var(--on-positive-container);
-    }
-    .case-feedback-box.incorrect {
-      background: var(--error-container);
-      border: 2px solid var(--error);
-      color: var(--on-error-container);
-    }
-
-    .action-btn-row {
-      display: flex;
-      gap: 10px;
-      margin-top: var(--space-md);
-    }
-
-    .btn-primary {
-      background: var(--primary);
-      color: var(--on-primary);
-      border: 2px solid var(--primary);
-      padding: 8px 18px;
-      font-weight: 700;
-      cursor: pointer;
-      font-size: 0.9rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .btn-primary:hover { background: #0c1a2e; }
-
-    .btn-secondary {
-      background: var(--surface-container);
-      color: var(--on-surface);
-      border: 2px solid var(--outline-variant);
-      padding: 8px 18px;
-      font-weight: 600;
-      cursor: pointer;
-      font-size: 0.9rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-    }
-    .btn-secondary:hover { background: var(--surface-container-high); }
-
-    /* =========================================================
-       SECTION 4: MARC 21 GUIDE TAB (מדריך שדות MARC 21)
+       SECTION 3: MARC 21 GUIDE TAB (מדריך שדות MARC 21)
        ========================================================= */
     .section-card {
       background: var(--background);
@@ -951,7 +794,7 @@
     }
 
     @media print {
-      .nli-banner-badges, .nav-tabs, .btn-primary, .btn-secondary {
+      .nli-banner-badges, .nav-tabs, .btn-secondary {
         display: none !important;
       }
       .tab-pane {
@@ -1027,10 +870,6 @@
       <button class="nav-tab-btn" role="tab" aria-selected="false" id="tabBtnMarc" onclick="switchMainTab('marc')">
         <i data-lucide="database" aria-hidden="true" style="width: 18px; height: 18px;"></i>
         מדריך שדות MARC 21 וערכי קיטלוג
-      </button>
-      <button class="nav-tab-btn" role="tab" aria-selected="false" id="tabBtnSim" onclick="switchMainTab('sim')">
-        <i data-lucide="help-circle" aria-hidden="true" style="width: 18px; height: 18px;"></i>
-        מעבדת תרגול מקרים
       </button>
     </nav>
 
@@ -1503,59 +1342,6 @@
       </div>
     </section>
 
-    <!-- =========================================================================
-         TAB 4: CASE STUDY SIMULATOR (מעבדת תרגול מקרים)
-         ========================================================================= -->
-    <section id="pane-sim" class="tab-pane" role="tabpanel" aria-labelledby="tabBtnSim">
-      <div style="margin-bottom: var(--space-md); border-right: 4px solid var(--purple); padding-right: var(--space-md);">
-        <h2 style="margin: 0 0 4px; font-size: var(--headline-size);">מעבדת תרגול מקצועית לארכיונאים</h2>
-        <p style="margin: 0; font-size: 0.88rem; color: var(--on-surface-variant);">
-          88% מהארכיונאים ביקשו לתרגל דילמות אמיתיות. בחרו תרחיש, קבעו את סיווג הנגישות וקבלו משוב מידי על פי המדיניות.
-        </p>
-      </div>
-
-      <div class="simulator-container">
-        <!-- Case Navigation Sidebar (Populated dynamically) -->
-        <div class="case-nav-list" id="caseNavList"></div>
-
-        <!-- Case Interactive Workspace -->
-        <div class="case-workspace">
-          <div class="case-scenario-card">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-              <span id="caseBadge" class="node-tag tag-check"></span>
-              <span id="caseCategory" style="font-size: 0.78rem; font-weight: 700; color: var(--on-surface-variant);"></span>
-            </div>
-            <h3 id="caseTitle"></h3>
-            <p id="caseDescription" style="margin: 0; font-size: 0.92rem; line-height: 1.6;"></p>
-          </div>
-
-          <div style="font-size: 0.92rem; font-weight: 700; margin-bottom: 8px;">
-            כיצד תסווגו תיק זה בקטלוג הספרייה?
-          </div>
-
-          <div class="case-options-group" id="caseOptionsContainer"></div>
-
-          <div class="action-btn-row">
-            <button class="btn-primary" onclick="submitCaseAnswer()">
-              <i data-lucide="check" aria-hidden="true" style="width: 16px; height: 16px;"></i>
-              בדקו את החלטתכם
-            </button>
-            <button class="btn-secondary" onclick="nextCaseScenario()">
-              למקרה הבא
-              <i data-lucide="arrow-left" aria-hidden="true" style="width: 16px; height: 16px;"></i>
-            </button>
-          </div>
-
-          <!-- Feedback Box -->
-          <div id="caseFeedbackBox" class="case-feedback-box">
-            <div id="caseFeedbackTitle" style="font-weight: 800; font-size: 1.05rem; margin-bottom: 6px;"></div>
-            <div id="caseFeedbackText" style="font-size: 0.88rem; line-height: 1.55;"></div>
-            <div id="caseFeedbackMarc" style="margin-top: 10px; font-family: var(--font-mono); font-size: 0.82rem; background: rgba(0,0,0,0.06); padding: 6px 10px; border-radius: 3px;"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
   </main>
 
   <footer style="max-width: 1280px; margin: var(--space-2xl) auto 0; padding: var(--space-md) var(--space-lg); border-top: 2px solid var(--outline-variant); font-size: 0.82rem; color: var(--on-surface-variant); display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--space-sm);">
@@ -1570,7 +1356,7 @@
   <!-- Main Application Script -->
   <script>
     // =========================================================================
-    // 1. DATA REPOSITORIES
+    // 1. DATA REPOSITORY
     // =========================================================================
 
     const PRIVACY_DICTIONARY = [
@@ -1788,171 +1574,6 @@
       }
     ];
 
-    const SIMULATOR_CASES = [
-      {
-        id: 1,
-        title: "מכתבים אישיים משנת 1912",
-        category: "כלל 100 השנים ומעמד אישי",
-        description: "תיק התכתבות אינטימית בין בעל הארכיון לאשתו שנכתבו בעיר וילנה בין השנים 1910 ל-1912. המכתבים כוללים וידויים אישיים עמוקים על מחלות והתלבטויות דתיות.",
-        options: [
-          {
-            id: "a",
-            text: "לחסום לעיון (Staff Only) תחת 'פרטיות מידע רפואי'",
-            correct: false,
-            feedback: "שגוי. החומרים נוצרו לפני למעלה מ-100 שנה (בשנת 1912). על פי כלל 100 השנים, הזכות לפרטיות פוקעת במות האדם וחומרים אלה פטורים לחלוטין מבדיקת פרטיות!"
-          },
-          {
-            id: "b",
-            text: "לפתוח באופן מלא ולרשום בשדה 952: 'אין מגבלת פרטיות'",
-            correct: true,
-            feedback: "נכון ומדויק! כל החומרים נוצרו לפני יותר מ-100 שנה. על בסיס פקיעת הזכות לפרטיות במות האדם, אימצה הספרייה את כלל 100 השנים לפיו החומר פטור מבדיקת פרטיות ומסומן 'אין מגבלת פרטיות'."
-          },
-          {
-            id: "c",
-            text: "לפתוח לעיון פיזי בבניין בלבד תחת 'לא נבדקה פרטיות'",
-            correct: false,
-            feedback: "שגוי. אין צורך להגביל לעיון בבניין חומרים שנוצרו לפני 100 שנה ומעלה. הם זכאים להנגשה מלאה גם באינטרנט (בכפוף לזכויות יוצרים)."
-          }
-        ],
-        marcSnippet: "952 $$f אין מגבלת פרטיות"
-      },
-      {
-        id: 2,
-        title: "תיק ציונים וחוות דעת סטודנטים משנת 2014",
-        category: "פרטיות לימוד והוראה",
-        description: "בארכיון של פרופסור באוניברסיטה נמצא תיק הכולל טופסי ציונים, הערות פדגוגיות אישיות של מרצים ובקשות למלגות מחקר של סטודנטים לתואר שני משנת 2014.",
-        options: [
-          {
-            id: "a",
-            text: "פתוח באופן מלא כי מדובר בפעילות אקדמית רשמית",
-            correct: false,
-            feedback: "שגוי בהחלט. הערכות לימודיות, ציונים ובקשות למלגות של סטודנטים חיים מוגנות במפורש תחת הגנת הפרטיות ואינן פתוחות לציבור."
-          },
-          {
-            id: "b",
-            text: "לחסום לעיון (Staff Only) ולרשום בשדה 952: 'פרטיות לימוד והוראה'",
-            correct: true,
-            feedback: "מדויק! ציונים, בקשות למלגות ומענקים, והתכתבויות הנוגעות לתלמידים או סטודנטים מסווגים בערך המבוקר 'פרטיות לימוד והוראה' (טבלה 3 סעיף 10). התיק נחסם לעיון פיזי ומקוון."
-          },
-          {
-            id: "c",
-            text: "פתוח לעיון פיזי בלבד בבניין הספרייה",
-            correct: false,
-            feedback: "שגוי. כאשר תיק נבדק ומזוהה בו מידע פרטי מקטגוריות טבלה 3, הוא נחסם לחלוטין (Staff Only) גם לעיון פיזי בבניין וגם להנגשה ברשת!"
-          }
-        ],
-        marcSnippet: "952 $$f פרטיות לימוד והוראה"
-      },
-      {
-        id: 3,
-        title: "תצלומי אלבום משפחתי וחזרות מ-1975",
-        category: "המבחן המהותי של פגיעה",
-        description: "אלבום תצלומים מתוך ארכיון שחקנית תיאטרון משנת 1975 הכולל תצלומי סטודיו, תמונות מחזרות על הבמה, ותמונות מאירוע יום הולדת משפחתי. אין תצלומי עירום ואין מצבים מביכים.",
-        options: [
-          {
-            id: "a",
-            text: "לפתוח באופן מלא ולסמן 'אין מגבלת פרטיות'",
-            correct: true,
-            feedback: "נכון מאוד! המבחן הקובע אינו האם מדובר באירוע פרטי, אלא המבחן המהותי: האם יש חשש לפגיעה, ביזוי או השפלה? תצלומי משפחה שגרתיים, סטודיו וחזרות אינם כוללים אלמנטים פוגעניים ולכן אינם מוגבלים מטעמי פרטיות."
-          },
-          {
-            id: "b",
-            text: "לחסום לעיון עקב 'פרטיות מידע רגיש'",
-            correct: false,
-            feedback: "שגוי. מדיניות הספרייה מדגישה שאין לחסום תצלומי אירועים משפחתיים, פורטרטים או חזרות אלא אם הפריט כולל אלמנטים משפילים או מבזים."
-          },
-          {
-            id: "c",
-            text: "לחסום מחוץ לבניין כי לא קיבלנו אישור מכל המצולמים",
-            correct: false,
-            feedback: "שגוי. אין דרישה לפנות למצולמים באוספי תצלומים שאינם פוגעניים ואינם חורגים מהסביר."
-          }
-        ],
-        marcSnippet: "952 $$f אין מגבלת פרטיות"
-      },
-      {
-        id: 4,
-        title: "ארכיון ענק (3,000 תיקים) משנות ה-70",
-        category: "לא נבדקה פרטיות (15–100 שנה)",
-        description: "ארכיון מוסדי גדול הכולל כ-3,000 תיקים משנים 1965–1985. משיקולי כוח אדם ועלות-תועלת, לא התאפשר לבצע בדיקת פרטיות פרטנית ברמת התיק הבודד.",
-        options: [
-          {
-            id: "a",
-            text: "לחסום את כל 3,000 התיקים (Staff Only) למשך 70 שנה",
-            correct: false,
-            feedback: "שגוי ומחמיר מדי ללא הצדקה. חומרים שנוצרו לפני 16 עד 99 שנה ושלא נבדקו אינם נחסמים לחלוטין, אלא מונגשים לעיון פיזי בבניין."
-          },
-          {
-            id: "b",
-            text: "לפתוח לעיון פיזי בבניין הספרייה, ולחסום מחוץ לבניין תחת 'לא נבדקה פרטיות'",
-            correct: true,
-            feedback: "מצוין! על פי סעיף ב.3 במסמך המדיניות: תיקים שלא נבדקו ונוצרו לפני 16 עד 99 שנה פתוחים כברירת מחדל לעיון פיזי בבניין הספרייה (הערכת סיכון נמוכה), אך חסומים לצפייה מקוונת באינטרנט מחוץ לבניין."
-          },
-          {
-            id: "c",
-            text: "לפתוח באופן מלא באינטרנט כי עברו יותר מ-40 שנה",
-            correct: false,
-            feedback: "שגוי. פתיחה מלאה ברשת מותרת רק לחומרים שנבדקו ולא נמצאה בהם מגבלה, או שעברו 100 שנה."
-          }
-        ],
-        marcSnippet: "952 $$f לא נבדקה פרטיות"
-      },
-      {
-        id: 5,
-        title: "יומן אישי עם סעיף חיסיון בחוזה ההפקדה",
-        category: "חיסיון מפקיד לעומת פרטיות",
-        description: "יומן אישי שנמסר בהפקדה בשנת 2020. בהסכם ההפקדה מול הספרייה נקבע במפורש: 'היומן יישאר סגור לעיון הציבור למשך 25 שנה מיום פטירת המפקיד' (המפקיד נפטר בשנת 2022).",
-        options: [
-          {
-            id: "a",
-            text: "לרשום בשדה 952: 'חיסיון מפקיד עד 2047' ולחסום את התיק",
-            correct: true,
-            feedback: "תשובה מדויקת! שנת 2022 + 25 שנה = 2047. מגבלות חיסיון מבוססות על התחייבות חוזית ואינן נתונות לשיקול דעת הספרייה. התיק ייחסם לעיון עד שנת 2047."
-          },
-          {
-            id: "b",
-            text: "לקרוא את היומן ולבדוק אם יש בו מידע רפואי לפני שקובעים חיסיון",
-            correct: false,
-            feedback: "שגוי. מגבלת חיסיון אינה מבוססת על בדיקת החומרים עצמם על ידי הארכיונאי אלא על החוזה. רק בתום תקופת החיסיון ייבדק התוכן מטעמי פרטיות."
-          },
-          {
-            id: "c",
-            text: "לבטל את החיסיון כי זכות הציבור לדעת גוברת על חוזה ההפקדה",
-            correct: false,
-            feedback: "שגוי לחלוטין. הפרת תנאי הסכם הפקדה היא עבירה על החוזה ומסכנת את אמון המפקידים בספרייה."
-          }
-        ],
-        marcSnippet: "952 $$f אין מגבלת פרטיות $$i חיסיון מפקיד עד 2047"
-      },
-      {
-        id: 6,
-        title: "תצלום פצועים בפיגוע משנת 2002 עם זיהוי שמות",
-        category: "מידע רפואי / צנעת הפרט / טראומה",
-        description: "תצלום עיתונות מקורי משנת 2002 המתעד נפגעי פיגוע בהגיעם לבית החולים. בתצלום נראים פניהם של הנפגעים בבירור, ובכיתוב המקורי מצורפים שמותיהם ופירוט פציעותיהם.",
-        options: [
-          {
-            id: "a",
-            text: "פתוח באופן מלא כי התמונה צולמה במקום ציבורי ופורסמה בעבר",
-            correct: false,
-            feedback: "שגוי. תצלום של פציעה וזיהוי של אדם במצב רפואי קשה פוגע בצנעת הפרט ובכבוד האדם, ואין בעובדה שצולם ברשות הרבים כדי לפטור מהגנת הפרטיות!"
-          },
-          {
-            id: "b",
-            text: "לחסום לעיון (Staff Only) תחת 'פרטיות מידע רפואי' או 'פרטיות מידע רגיש'",
-            correct: true,
-            feedback: "מדויק! תצלומי פציעות ומצב רפואי עם זיהוי שמי של מושא המידע עונים למבחן הנזק (סכנה לפגיעה נפשית, השפלה ופגיעה בצנעת הפרט). התיק נחסם לעיון."
-          },
-          {
-            id: "c",
-            text: "למחוק את השמות ברישום הקטלוג ולהנגיש באינטרנט",
-            correct: false,
-            feedback: "שגוי. מדיניות הספרייה הלאומית אינה מאמצת מחיקת פרטי זיהוי (התממה/אנונימיזציה) ללא אישור עקרוני ודיון בוועדת הנגשה."
-          }
-        ],
-        marcSnippet: "952 $$f פרטיות מידע רפואי"
-      }
-    ];
-
     // =========================================================================
     // 2. APPLICATION STATE & INITIALIZATION
     // =========================================================================
@@ -1967,8 +1588,6 @@
         reviewed: 'yes',
         privacyVal: 'none'
       },
-      currentCaseIndex: 0,
-      caseAnswers: {},
       dictSearch: '',
       dictFilter: 'all'
     };
@@ -1976,8 +1595,6 @@
     function initApp() {
       renderDictionaryCards();
       updateQuickMarcBuilder();
-      renderCaseNavList();
-      loadCaseScenario(appState.currentCaseIndex);
       calculateWizard();
 
       if (window.lucide) {
@@ -2011,8 +1628,7 @@
       const tabMap = {
         wizard: { btn: 'tabBtnWizard', pane: 'pane-wizard' },
         dict:   { btn: 'tabBtnDict',   pane: 'pane-dict' },
-        marc:   { btn: 'tabBtnMarc',   pane: 'pane-marc' },
-        sim:    { btn: 'tabBtnSim',    pane: 'pane-sim' }
+        marc:   { btn: 'tabBtnMarc',   pane: 'pane-marc' }
       };
 
       const target = tabMap[tabKey];
@@ -2246,109 +1862,7 @@
     }
 
     // =========================================================================
-    // 6. CASE STUDY SIMULATOR
-    // =========================================================================
-
-    function renderCaseNavList() {
-      const container = document.getElementById('caseNavList');
-      if (!container) return;
-      container.innerHTML = '';
-
-      SIMULATOR_CASES.forEach((c, idx) => {
-        const item = document.createElement('div');
-        item.className = 'case-nav-item' + (idx === appState.currentCaseIndex ? ' active' : '');
-        item.onclick = () => loadCaseScenario(idx);
-
-        item.innerHTML = `
-          <span class="case-nav-num">תרחיש ${idx + 1} מתוך ${SIMULATOR_CASES.length}</span>
-          <div class="case-nav-title">${c.title}</div>
-          <div class="case-nav-sub">${c.category}</div>
-        `;
-        container.appendChild(item);
-      });
-    }
-
-    function loadCaseScenario(idx) {
-      appState.currentCaseIndex = idx;
-
-      document.querySelectorAll('.case-nav-item').forEach((el, i) => {
-        el.classList.toggle('active', i === idx);
-      });
-
-      const c = SIMULATOR_CASES[idx];
-      if (!c) return;
-
-      document.getElementById('caseBadge').textContent = `מקרה ${idx + 1} מתוך ${SIMULATOR_CASES.length}`;
-      document.getElementById('caseCategory').textContent = c.category;
-      document.getElementById('caseTitle').textContent = c.title;
-      document.getElementById('caseDescription').textContent = c.description;
-
-      const optsContainer = document.getElementById('caseOptionsContainer');
-      optsContainer.innerHTML = '';
-
-      const feedbackBox = document.getElementById('caseFeedbackBox');
-      feedbackBox.className = 'case-feedback-box';
-
-      c.options.forEach((opt, optIdx) => {
-        const label = document.createElement('label');
-        label.className = 'case-option-label';
-        label.id = `lbl_opt_${optIdx}`;
-
-        const isChecked = appState.caseAnswers[c.id] === opt.id;
-        if (isChecked) label.classList.add('selected');
-
-        label.innerHTML = `
-          <input type="radio" name="case_opt" value="${opt.id}" ${isChecked ? 'checked' : ''} onchange="selectCaseOption(${optIdx})">
-          <div>${opt.text}</div>
-        `;
-        optsContainer.appendChild(label);
-      });
-
-      if (appState.caseAnswers[c.id]) {
-        submitCaseAnswer(false);
-      }
-    }
-
-    function selectCaseOption(optIdx) {
-      document.querySelectorAll('.case-option-label').forEach((lbl, idx) => {
-        lbl.classList.toggle('selected', idx === optIdx);
-      });
-    }
-
-    function submitCaseAnswer(showAlert = true) {
-      const c = SIMULATOR_CASES[appState.currentCaseIndex];
-      if (!c) return;
-
-      const selected = document.querySelector('input[name="case_opt"]:checked');
-      if (!selected) {
-        if (showAlert) alert('אנא בחרו אחת מהאפשרויות לפני בדיקת ההחלטה.');
-        return;
-      }
-
-      const chosenId = selected.value;
-      appState.caseAnswers[c.id] = chosenId;
-
-      const chosenOpt = c.options.find(o => o.id === chosenId);
-      const feedbackBox = document.getElementById('caseFeedbackBox');
-      const titleEl = document.getElementById('caseFeedbackTitle');
-      const textEl = document.getElementById('caseFeedbackText');
-      const marcEl = document.getElementById('caseFeedbackMarc');
-
-      feedbackBox.className = 'case-feedback-box visible ' + (chosenOpt.correct ? 'correct' : 'incorrect');
-      titleEl.textContent = chosenOpt.correct
-        ? '✓ החלטה נכונה על פי המדיניות!'
-        : '✗ החלטה שגויה או שאינה תואמת את המדיניות';
-      textEl.textContent = chosenOpt.feedback;
-      marcEl.innerHTML = `<strong>רישום נדרש בקטלוג:</strong> <code>${c.marcSnippet}</code>`;
-    }
-
-    function nextCaseScenario() {
-      const nextIdx = (appState.currentCaseIndex + 1) % SIMULATOR_CASES.length;
-      loadCaseScenario(nextIdx);
-    }
-
-    // =========================================================================
-    // 7. MARC 21 GUIDE TAB
+    // 6. MARC 21 GUIDE TAB
     // =========================================================================
 
     function filter952Table(query) {
